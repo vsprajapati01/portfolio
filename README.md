@@ -11,6 +11,7 @@ Aspiring Data Analyst, MS Computer Science at Saint Leo University, graduating D
 - Book Recommendation System — recommendation system project
 - PRL Gamma Spectrometry Project — Data Acquisition & Processing Software for Coincidence Gamma-Gamma Spectrometry
 - Retail Sales Performance Dashboard — Power BI dashboard
+- Black Friday & Cyber Week Sales — end-to-end analysis of 408,000 holiday purchases (2023-2025): Python cleaning, SQL, Power BI dashboard ($79.40M revenue)
 
 ## Skills
 
